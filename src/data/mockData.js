@@ -1,0 +1,56 @@
+export const mockTransactions = [
+  { id: 1, date: "2026-01-05", description: "Monthly Salary", amount: 5200, category: "Salary", type: "income" },
+  { id: 2, date: "2026-01-08", description: "Grocery Shopping", amount: 124.50, category: "Food", type: "expense" },
+  { id: 3, date: "2026-01-10", description: "Electric Bill", amount: 89.00, category: "Utilities", type: "expense" },
+  { id: 4, date: "2026-01-12", description: "Netflix Subscription", amount: 15.99, category: "Entertainment", type: "expense" },
+  { id: 5, date: "2026-01-15", description: "Freelance Web Project", amount: 800, category: "Freelance", type: "income" },
+  { id: 6, date: "2026-01-18", description: "Gas Station", amount: 45.00, category: "Transport", type: "expense" },
+  { id: 7, date: "2026-01-20", description: "Restaurant Dinner", amount: 67.80, category: "Food", type: "expense" },
+  { id: 8, date: "2026-01-22", description: "Internet Bill", amount: 59.99, category: "Utilities", type: "expense" },
+  { id: 9, date: "2026-01-25", description: "Gym Membership", amount: 40.00, category: "Health", type: "expense" },
+  { id: 10, date: "2026-01-28", description: "Book Purchase", amount: 22.99, category: "Entertainment", type: "expense" },
+
+  { id: 11, date: "2026-02-05", description: "Monthly Salary", amount: 5200, category: "Salary", type: "income" },
+  { id: 12, date: "2026-02-07", description: "Grocery Shopping", amount: 98.30, category: "Food", type: "expense" },
+  { id: 13, date: "2026-02-09", description: "Uber Rides", amount: 34.50, category: "Transport", type: "expense" },
+  { id: 14, date: "2026-02-11", description: "Rent Payment", amount: 1200, category: "Rent", type: "expense" },
+  { id: 15, date: "2026-02-14", description: "Valentine Dinner", amount: 95.00, category: "Food", type: "expense" },
+  { id: 16, date: "2026-02-16", description: "Freelance Design Work", amount: 600, category: "Freelance", type: "income" },
+  { id: 17, date: "2026-02-18", description: "Phone Bill", amount: 45.00, category: "Utilities", type: "expense" },
+  { id: 18, date: "2026-02-20", description: "Movie Tickets", amount: 28.00, category: "Entertainment", type: "expense" },
+  { id: 19, date: "2026-02-22", description: "Parking Fee", amount: 15.00, category: "Transport", type: "expense" },
+  { id: 20, date: "2026-02-25", description: "Doctor Visit", amount: 120.00, category: "Health", type: "expense" },
+
+  { id: 21, date: "2026-03-05", description: "Monthly Salary", amount: 5200, category: "Salary", type: "income" },
+  { id: 22, date: "2026-03-07", description: "Grocery Shopping", amount: 156.20, category: "Food", type: "expense" },
+  { id: 23, date: "2026-03-09", description: "Electric Bill", amount: 102.00, category: "Utilities", type: "expense" },
+  { id: 24, date: "2026-03-11", description: "Rent Payment", amount: 1200, category: "Rent", type: "expense" },
+  { id: 25, date: "2026-03-13", description: "Spotify Subscription", amount: 9.99, category: "Entertainment", type: "expense" },
+  { id: 26, date: "2026-03-15", description: "Freelance Consulting", amount: 1100, category: "Freelance", type: "income" },
+  { id: 27, date: "2026-03-17", description: "Gas Station", amount: 52.00, category: "Transport", type: "expense" },
+  { id: 28, date: "2026-03-19", description: "Grocery Shopping", amount: 87.40, category: "Food", type: "expense" },
+  { id: 29, date: "2026-03-21", description: "Gym Membership", amount: 40.00, category: "Health", type: "expense" },
+  { id: 30, date: "2026-03-24", description: "Coffee Shops", amount: 32.50, category: "Food", type: "expense" },
+  { id: 31, date: "2026-03-26", description: "Online Course", amount: 49.99, category: "Entertainment", type: "expense" },
+  { id: 32, date: "2026-03-28", description: "Car Maintenance", amount: 280.00, category: "Transport", type: "expense" },
+  { id: 33, date: "2026-03-30", description: "Dividend Income", amount: 150, category: "Salary", type: "income" },
+
+  { id: 34, date: "2026-04-01", description: "Monthly Salary", amount: 5200, category: "Salary", type: "income" },
+  { id: 35, date: "2026-04-02", description: "Rent Payment", amount: 1200, category: "Rent", type: "expense" },
+  { id: 36, date: "2026-04-03", description: "Grocery Shopping", amount: 110.75, category: "Food", type: "expense" },
+  { id: 37, date: "2026-04-04", description: "Internet Bill", amount: 59.99, category: "Utilities", type: "expense" },
+  { id: 38, date: "2026-04-05", description: "Lunch Out", amount: 18.50, category: "Food", type: "expense" },
+];
+
+export const categories = ["Food", "Rent", "Transport", "Entertainment", "Utilities", "Salary", "Freelance", "Health"];
+
+export const categoryColors = {
+  Food: "#f97316",
+  Rent: "#8b5cf6",
+  Transport: "#3b82f6",
+  Entertainment: "#ec4899",
+  Utilities: "#14b8a6",
+  Salary: "#22c55e",
+  Freelance: "#06b6d4",
+  Health: "#ef4444",
+};
